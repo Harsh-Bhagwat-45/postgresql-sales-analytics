@@ -1,6 +1,9 @@
 
 -- ==================================================
 -- Phase 02: Data Understanding & Profiling
+-- step 2.1: Data Source & Schema Understanding
+-- And 
+-- step 2.2 : Data Grain & Relationship Validation
 -- ==================================================
 
 
