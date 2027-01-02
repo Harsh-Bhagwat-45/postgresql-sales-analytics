@@ -21,7 +21,7 @@ The analysis uses the existing Gold Layer:
 | Phase | Description | Status |
 |---|---|---|
 | 01 | Business Understanding & Requirements | Completed |
-| 02 | Data Understanding & Profiling | Pending |
+| 02 | Data Understanding & Profiling | Completed |
 | 03 | Business Metrics & KPI Framework | Pending |
 | 04 | Exploratory Data Analysis | Pending |
 | 05 | Advanced Analytics | Pending |
@@ -41,11 +41,17 @@ The workflow may change based on data profiling and analytical findings.
 
 ## Repository Structure
 
+Key project files:
+
 ```text
 postgresql-sales-analytics/
 ├── docs/
-│   └── 01_business_requirements.md
+│   ├── 01_business_requirements.md
+│   └── 02_data_profiling.md
 ├── scripts/
+│   ├── 02_data_profiling.sql
+│   ├── 02_03_dimension_profiling.sql
+│   └── 02_04_05_date_and_numerical_profiling.sql
 ├── README.md
 └── .gitignore
 ```
@@ -53,9 +59,12 @@ postgresql-sales-analytics/
 ## Documentation
 
 - [Business Requirements](docs/01_business_requirements.md)
+- [Data Profiling Report](docs/02_data_profiling.md)
 
 ## Project Status
 
 **In Progress**
+
+Phases 01 and 02 are completed. The next phase is Business Metrics & KPI Framework.
 
 The project is being developed incrementally. SQL scripts, analytical findings, and documentation will be added as each phase is completed.
